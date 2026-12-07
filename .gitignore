@@ -1,0 +1,3 @@
+*.o
+/astroguard
+/test_cg_algorithms
